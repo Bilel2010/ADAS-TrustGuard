@@ -1,0 +1,5 @@
+{
+  "name": "11_no_closing_control",
+  "base": "03_no_closing.json",
+  "events": []
+}

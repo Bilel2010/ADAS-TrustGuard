@@ -1,0 +1,13 @@
+{
+  "name": "03_bias",
+  "base": "01_stationary_target.json",
+  "events": [
+    {
+      "kind": "bias",
+      "target": "CameraObservation",
+      "start_tick": 5,
+      "end_tick": 30,
+      "value": 8
+    }
+  ]
+}

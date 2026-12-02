@@ -1,0 +1,13 @@
+{
+  "name": "07_duplicate",
+  "base": "01_stationary_target.json",
+  "events": [
+    {
+      "kind": "duplicate",
+      "target": "RadarObservation",
+      "start_tick": 5,
+      "end_tick": 30,
+      "value": 0
+    }
+  ]
+}

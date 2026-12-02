@@ -1,0 +1,13 @@
+{
+  "name": "06_synthetic_value",
+  "base": "01_stationary_target.json",
+  "events": [
+    {
+      "kind": "synthetic_value",
+      "target": "RadarObservation",
+      "start_tick": 5,
+      "end_tick": 30,
+      "value": 8
+    }
+  ]
+}
