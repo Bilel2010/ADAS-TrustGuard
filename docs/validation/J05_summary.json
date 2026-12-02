@@ -1,0 +1,318 @@
+[
+  {
+    "scenario": "01_stationary_target",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 3.0000000000000004,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 7.105427357601002e-15,
+      "final_gap_m": 7.105427357601002e-15,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "WARNING": 11,
+        "BRAKING": 18
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 3.0000000000000004
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 3.4118518518518783,
+      "final_gap_m": 3.4118518518518783,
+      "final_ego_speed_kmh": 0.0,
+      "first_brake_s": 1.2000000000000002,
+      "brake_cycles": 28,
+      "braking_duration_s": 2.7999999999999994,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "WARNING": 25,
+        "BRAKING": 28,
+        "NORMAL": 26
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 8.0
+    }
+  },
+  {
+    "scenario": "02_moving_target",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 4.2,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 5.684341886080802e-14,
+      "final_gap_m": 5.684341886080802e-14,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 12,
+        "WARNING": 15,
+        "BRAKING": 14
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 4.2
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 3.1333333333332547,
+      "final_gap_m": 3.2533333333331456,
+      "final_ego_speed_kmh": 29.760000000000016,
+      "first_brake_s": 2.8000000000000003,
+      "brake_cycles": 14,
+      "braking_duration_s": 1.4,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 30,
+        "WARNING": 35,
+        "BRAKING": 14
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 8.0
+    }
+  },
+  {
+    "scenario": "03_no_closing",
+    "seed": 42,
+    "without_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 20.0,
+      "final_gap_m": 61.666666666666735,
+      "final_ego_speed_kmh": 30.000000000000004,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 49
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 5.0
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 20.0,
+      "final_gap_m": 61.666666666666735,
+      "final_ego_speed_kmh": 30.000000000000004,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 49
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 5.0
+    }
+  },
+  {
+    "scenario": "04_target_braking",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 4.060740740740744,
+      "impact_ego_speed_kmh": 50.0,
+      "min_gap_m": 0.0,
+      "final_gap_m": 0.0,
+      "final_ego_speed_kmh": 50.0,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 21,
+        "WARNING": 6,
+        "BRAKING": 13
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 4.060740740740744
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 1.4351851851852189,
+      "final_gap_m": 1.4351851851852189,
+      "final_ego_speed_kmh": 0.0,
+      "first_brake_s": 2.8000000000000003,
+      "brake_cycles": 24,
+      "braking_duration_s": 2.4,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 48,
+        "WARNING": 7,
+        "BRAKING": 24
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 8.0
+    }
+  },
+  {
+    "scenario": "05_insufficient_gap",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 0.5999999999999998,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 0.0,
+      "final_gap_m": 0.0,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "BRAKING": 5
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 0.5999999999999998
+    },
+    "with_aeb": {
+      "collision": true,
+      "contact_time_s": 0.6555555555555554,
+      "impact_ego_speed_kmh": 48.00000000000001,
+      "min_gap_m": 0.0,
+      "final_gap_m": 0.0,
+      "final_ego_speed_kmh": 48.00000000000001,
+      "first_brake_s": 0.1,
+      "brake_cycles": 6,
+      "braking_duration_s": 0.5555555555555555,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "BRAKING": 6
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 0.6555555555555554
+    }
+  },
+  {
+    "scenario": "06_nominal_noise",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 3.0000000000000004,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 7.105427357601002e-15,
+      "final_gap_m": 7.105427357601002e-15,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "WARNING": 12,
+        "BRAKING": 17
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 3.0000000000000004
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 3.6385185185185236,
+      "final_gap_m": 3.6385185185185236,
+      "final_ego_speed_kmh": 0.0,
+      "first_brake_s": 1.2000000000000002,
+      "brake_cycles": 28,
+      "braking_duration_s": 2.8,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "WARNING": 26,
+        "BRAKING": 28,
+        "NORMAL": 25
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 8.0
+    }
+  },
+  {
+    "scenario": "07_low_visibility",
+    "seed": 42,
+    "without_aeb": {
+      "collision": true,
+      "contact_time_s": 3.0000000000000004,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 7.105427357601002e-15,
+      "final_gap_m": 7.105427357601002e-15,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "UNAVAILABLE": 30
+      },
+      "unavailable_cycles": 30,
+      "duration_s": 3.0000000000000004
+    },
+    "with_aeb": {
+      "collision": true,
+      "contact_time_s": 3.0000000000000004,
+      "impact_ego_speed_kmh": 60.00000000000001,
+      "min_gap_m": 7.105427357601002e-15,
+      "final_gap_m": 7.105427357601002e-15,
+      "final_ego_speed_kmh": 60.00000000000001,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "UNAVAILABLE": 30
+      },
+      "unavailable_cycles": 30,
+      "duration_s": 3.0000000000000004
+    }
+  },
+  {
+    "scenario": "08_equal_speed",
+    "seed": 42,
+    "without_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 25.0,
+      "final_gap_m": 25.00000000000007,
+      "final_ego_speed_kmh": 40.0,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 49
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 5.0
+    },
+    "with_aeb": {
+      "collision": false,
+      "contact_time_s": null,
+      "impact_ego_speed_kmh": null,
+      "min_gap_m": 25.0,
+      "final_gap_m": 25.00000000000007,
+      "final_ego_speed_kmh": 40.0,
+      "first_brake_s": null,
+      "brake_cycles": 0,
+      "braking_duration_s": 0,
+      "decision_states": {
+        "INITIALIZING": 1,
+        "NORMAL": 49
+      },
+      "unavailable_cycles": 0,
+      "duration_s": 5.0
+    }
+  }
+]

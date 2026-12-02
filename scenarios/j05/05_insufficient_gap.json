@@ -1,0 +1,25 @@
+{
+  "dynamics": {
+    "name": "05_insufficient_gap",
+    "ego_speed_kmh": 60,
+    "target_speed_kmh": 0,
+    "initial_gap_m": 10,
+    "duration_s": 5,
+    "commands": [
+      {
+        "start_s": 0,
+        "target_accel_mps2": 0
+      }
+    ]
+  },
+  "seed": 42,
+  "visibility": 1,
+  "radar": {
+    "noise_std_m": 0,
+    "max_range_m": 120
+  },
+  "camera": {
+    "noise_std_m": 0,
+    "max_range_m": 100
+  }
+}
