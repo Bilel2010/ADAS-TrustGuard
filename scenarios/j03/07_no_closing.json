@@ -1,0 +1,12 @@
+{
+  "name": "Target moving faster",
+  "ego_speed_kmh": 30,
+  "target_speed_kmh": 60,
+  "initial_gap_m": 20,
+  "duration_s": 5,
+  "commands": [
+    {
+      "start_s": 0
+    }
+  ]
+}

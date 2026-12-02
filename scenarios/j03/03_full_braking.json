@@ -1,0 +1,13 @@
+{
+  "name": "Full braking before stationary target",
+  "ego_speed_kmh": 60,
+  "target_speed_kmh": 0,
+  "initial_gap_m": 40,
+  "duration_s": 5,
+  "commands": [
+    {
+      "start_s": 0,
+      "brake_pct": 100
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Scripted delayed braking",
+  "ego_speed_kmh": 60,
+  "target_speed_kmh": 0,
+  "initial_gap_m": 55,
+  "duration_s": 6,
+  "commands": [
+    {
+      "start_s": 0
+    },
+    {
+      "start_s": 2,
+      "brake_pct": 100
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Constant speed",
+  "ego_speed_kmh": 60,
+  "target_speed_kmh": 30,
+  "initial_gap_m": 60,
+  "duration_s": 4,
+  "commands": [
+    {
+      "start_s": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Acceleration from rest",
+  "ego_speed_kmh": 0,
+  "target_speed_kmh": 30,
+  "initial_gap_m": 30,
+  "duration_s": 10,
+  "commands": [
+    {
+      "start_s": 0,
+      "ego_accel_mps2": 2
+    }
+  ]
+}
