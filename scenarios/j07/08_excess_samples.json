@@ -1,0 +1,13 @@
+{
+  "name": "08_excess_samples",
+  "base": "01_stationary_target.json",
+  "events": [
+    {
+      "kind": "excess_samples",
+      "target": "CameraObservation",
+      "start_tick": 5,
+      "end_tick": 30,
+      "value": 2
+    }
+  ]
+}

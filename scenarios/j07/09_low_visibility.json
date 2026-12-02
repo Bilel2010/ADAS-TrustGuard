@@ -1,0 +1,13 @@
+{
+  "name": "09_low_visibility",
+  "base": "01_stationary_target.json",
+  "events": [
+    {
+      "kind": "visibility",
+      "target": "environment",
+      "start_tick": 5,
+      "end_tick": 30,
+      "value": 0.2
+    }
+  ]
+}
