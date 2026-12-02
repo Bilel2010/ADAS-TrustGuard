@@ -1,0 +1,31 @@
+VERSION "TrustGuard academic virtual CAN J06"
+
+NS_ :
+BS_:
+BU_: RadarECU CameraECU VehicleECU AEBECU BrakeECU Monitor
+
+BO_ 256 RadarObservation: 8 RadarECU
+ SG_ Distance_m : 0|19@1+ (0.001,0) [0|500] "m" AEBECU,Monitor
+ SG_ Quality : 19|7@1+ (0.01,0) [0|1] "" AEBECU,Monitor
+ SG_ Status : 26|2@1+ (1,0) [0|2] "" AEBECU,Monitor
+ SG_ Counter : 28|8@1+ (1,0) [0|255] "" AEBECU,Monitor
+ SG_ Tick : 36|24@1+ (1,0) [0|16777215] "" AEBECU,Monitor
+
+BO_ 257 CameraObservation: 8 CameraECU
+ SG_ Distance_m : 0|19@1+ (0.001,0) [0|500] "m" AEBECU,Monitor
+ SG_ Quality : 19|7@1+ (0.01,0) [0|1] "" AEBECU,Monitor
+ SG_ Status : 26|2@1+ (1,0) [0|2] "" AEBECU,Monitor
+ SG_ Counter : 28|8@1+ (1,0) [0|255] "" AEBECU,Monitor
+ SG_ Tick : 36|24@1+ (1,0) [0|16777215] "" AEBECU,Monitor
+
+BO_ 258 EgoSpeed: 8 VehicleECU
+ SG_ Speed_mps : 0|15@1+ (0.001,0) [0|16.667] "m/s" AEBECU,Monitor
+ SG_ Counter : 28|8@1+ (1,0) [0|255] "" AEBECU,Monitor
+ SG_ Tick : 36|24@1+ (1,0) [0|16777215] "" AEBECU,Monitor
+
+BO_ 259 BrakeRequest: 8 AEBECU
+ SG_ Brake_pct : 0|14@1+ (0.01,0) [0|100] "%" BrakeECU,Monitor
+ SG_ State : 14|3@1+ (1,0) [0|4] "" BrakeECU,Monitor
+ SG_ Counter : 28|8@1+ (1,0) [0|255] "" BrakeECU,Monitor
+ SG_ Tick : 36|24@1+ (1,0) [0|16777215] "" BrakeECU,Monitor
+
