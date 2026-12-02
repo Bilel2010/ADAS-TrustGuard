@@ -1,0 +1,5 @@
+project: ADAS TrustGuard
+milestone: J01
+version: 0.1.0
+mode: simulation_only
+# Automotive parameters will be specified and reviewed in J02/J03.

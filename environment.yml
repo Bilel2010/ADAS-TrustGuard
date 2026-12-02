@@ -1,0 +1,10 @@
+name: adas-trustguard-py311
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - setuptools>=68
+  - wheel
+  - pip:
+      - -r requirements.txt
