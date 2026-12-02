@@ -1,0 +1,5 @@
+﻿id,situation,dysfonctionnement,danger,severity,exposure,controllability,asil_provisoire,goal,justification
+HE-01,Approche à 50–60 km/h d’un véhicule lent/arrêté,Freinage nécessaire absent,Collision frontale,S3,E4,C3,D,SG-01,Blessures potentiellement mortelles ; situation supposée fréquente ; marge de réaction faible.
+HE-02,Conduite à 40–60 km/h avec suiveur proche (conceptuel),Freinage fort sans nécessité,Collision arrière,S3,E3,C3,C,SG-02,Conséquence grave possible ; exposition moyenne supposée ; suiveur peu capable d’éviter.
+HE-03,Rapprochement d’un véhicule en mouvement,Freinage tardif ou insuffisant,Collision frontale,S3,E3,C3,C,SG-01,Impact grave possible ; fréquence moyenne supposée ; temps disponible limité.
+HE-04,Conduite avec perte des mesures,Indisponibilité non signalée de l’AEB,"Absence de réaction du conducteur, collision",S3,E3,C2,B,SG-03,Blessures graves à mortelles possibles ; exposition moyenne supposée ; conducteur peut parfois réagir.

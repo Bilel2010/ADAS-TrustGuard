@@ -1,0 +1,4 @@
+﻿id,condition,insuffisance,effet,goal
+SO-01,Brouillard simulé,Caméra moins précise sans panne,Distance surestimée ou absence de mesure,SOT-01
+SO-02,Contraste faible simulé,Qualité insuffisante de perception nominale,Mesure incertaine,SOT-01
+SO-03,Conditions non vues par IA,Distribution de données différente,Score d’anomalie peu fiable,SOT-01

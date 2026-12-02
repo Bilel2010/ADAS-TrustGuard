@@ -1,0 +1,5 @@
+﻿id,actif,propriete,menace,impact_safety,impact,faisabilite,priorite,goal
+TH-01,Distance reçue,Intégrité,Donnée incohérente ou modifiée,HE-01;HE-02,Élevé,Moyenne,Prioritaire,CG-01
+TH-02,Messages de perception,Fraîcheur,Donnée ancienne réutilisée,HE-01;HE-03,Élevé,Moyenne,Prioritaire,CG-01
+TH-03,Disponibilité du transport,Disponibilité,Absence ou fréquence anormale de messages,HE-04,Élevé,Moyenne,Prioritaire,CG-01
+TH-04,Commande autorisée,Intégrité,Commande hors chemin autorisé,HE-01;HE-02,Élevé,Faible,À traiter,CG-02

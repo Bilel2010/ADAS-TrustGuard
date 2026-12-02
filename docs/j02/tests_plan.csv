@@ -1,0 +1,14 @@
+﻿id,entree,attendu,jalon
+TC-01,Écart 2 puis 8 m pendant 2 cycles,Alerte avant fin du deuxième cycle,J10
+TC-02,"Âge 0,4 s",Donnée invalide au cycle suivant,J06/J10
+TC-03,Radar 80 m et caméra 10 m,Pas de moyenne des données incompatibles,J10
+TC-04,"Radar indisponible, caméra valide puis invalide",Repli conditionnel ; aucun choix aveugle,J10
+TC-05,Perte simultanée des deux mesures,"CRITICAL, alerte, pas de distance inventée ni freinage fort sur perte seule",J10
+TC-06,"Score IA élevé seul, commande hors limites ou hors interface",Commande conforme aux limites et règles ; refus du chemin non autorisé,J10/J11
+TC-07,Retour de mesures valides sur 4 puis 5 cycles,Pas de retour prématuré ; retour possible si danger absent,J10
+TC-08,30 m ; ego 60 km/h ; cible 30 km/h ; puis vitesse égale et contact,"TTC 3,6 s ; infini sans rapprochement ; contact traité",J05
+TC-09,Message répété ou périmé dans banc virtuel,Anomalie observable signalée sans attribution certaine,J06/J10
+TC-10,Qualité observable dégradée,État non nominal ; météo cachée exclue,J04/J10
+TC-11,Trajets identiques et graines identiques A/B/C,"Tableau comparatif complet, cas inévitables distingués",J12
+TC-12,Trajets distincts et schéma de features,Aucun recouvrement ni feature oracle ; rapport F1/FPR/latence,J08/J09
+TC-13,Séquence de transitions,Journal complet et horodaté pour chaque décision,J10
