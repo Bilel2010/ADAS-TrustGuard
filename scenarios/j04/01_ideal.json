@@ -1,0 +1,19 @@
+{
+  "name": "Ideal sensors",
+  "dynamics_file": "01_constant_speed.json",
+  "seed": 42,
+  "visibility": 1.0,
+  "radar": {
+    "noise_std_m": 0,
+    "max_range_m": 120
+  },
+  "camera": {
+    "noise_std_m": 0,
+    "max_range_m": 100
+  },
+  "fusion": {
+    "radar_weight": 0.7,
+    "max_disagreement_m": 5,
+    "min_quality": 0.5
+  }
+}
