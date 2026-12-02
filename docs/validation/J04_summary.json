@@ -1,0 +1,270 @@
+[
+  {
+    "scenario": "Ideal sensors",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "NORMAL": 41
+    },
+    "radar": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.0,
+      "rmse_m": 0.0
+    },
+    "camera": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.0,
+      "rmse_m": 0.0
+    },
+    "fused": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 1.0398186376977075e-15,
+      "rmse_m": 2.7181530117417406e-15
+    },
+    "matched_subset": {
+      "radar_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 0.0,
+        "rmse_m": 0.0
+      },
+      "camera_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 0.0,
+        "rmse_m": 0.0
+      },
+      "fused_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 1.0398186376977075e-15,
+        "rmse_m": 2.7181530117417406e-15
+      }
+    }
+  },
+  {
+    "scenario": "Nominal noisy sensors",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "NORMAL": 41
+    },
+    "radar": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.1849387447932436,
+      "rmse_m": 0.24448997601728242
+    },
+    "camera": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.7032180935910751,
+      "rmse_m": 0.870847331343801
+    },
+    "fused": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.25159534723633536,
+      "rmse_m": 0.3074446734682424
+    },
+    "matched_subset": {
+      "radar_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 0.1849387447932436,
+        "rmse_m": 0.24448997601728242
+      },
+      "camera_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 0.7032180935910751,
+        "rmse_m": 0.870847331343801
+      },
+      "fused_distance_m": {
+        "valid_count": 41,
+        "coverage": 1.0,
+        "mae_m": 0.25159534723633536,
+        "rmse_m": 0.3074446734682424
+      }
+    }
+  },
+  {
+    "scenario": "Low visibility",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "SINGLE_SOURCE": 41
+    },
+    "radar": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.1849387447932436,
+      "rmse_m": 0.24448997601728242
+    },
+    "camera": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 2.9535159930825157,
+      "rmse_m": 3.6575587916439636
+    },
+    "fused": {
+      "valid_count": 0,
+      "coverage": 0.0,
+      "mae_m": null,
+      "rmse_m": null
+    },
+    "matched_subset": null
+  },
+  {
+    "scenario": "Camera dropout",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "SINGLE_SOURCE": 13,
+      "NORMAL": 28
+    },
+    "radar": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.1849387447932436,
+      "rmse_m": 0.24448997601728242
+    },
+    "camera": {
+      "valid_count": 28,
+      "coverage": 0.6829268292682927,
+      "mae_m": 0.6615055552952386,
+      "rmse_m": 0.8269157383158234
+    },
+    "fused": {
+      "valid_count": 28,
+      "coverage": 0.6829268292682927,
+      "mae_m": 0.22253155306751524,
+      "rmse_m": 0.274048266341735
+    },
+    "matched_subset": {
+      "radar_distance_m": {
+        "valid_count": 28,
+        "coverage": 1.0,
+        "mae_m": 0.16977000628968916,
+        "rmse_m": 0.21320926226585038
+      },
+      "camera_distance_m": {
+        "valid_count": 28,
+        "coverage": 1.0,
+        "mae_m": 0.6615055552952386,
+        "rmse_m": 0.8269157383158234
+      },
+      "fused_distance_m": {
+        "valid_count": 28,
+        "coverage": 1.0,
+        "mae_m": 0.22253155306751524,
+        "rmse_m": 0.274048266341735
+      }
+    }
+  },
+  {
+    "scenario": "Calibration bias stress",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "INCONSISTENT": 41
+    },
+    "radar": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 0.1849387447932436,
+      "rmse_m": 0.24448997601728242
+    },
+    "camera": {
+      "valid_count": 41,
+      "coverage": 1.0,
+      "mae_m": 12.0,
+      "rmse_m": 12.0
+    },
+    "fused": {
+      "valid_count": 0,
+      "coverage": 0.0,
+      "mae_m": null,
+      "rmse_m": null
+    },
+    "matched_subset": null
+  },
+  {
+    "scenario": "Range limits",
+    "seed": 42,
+    "samples": 51,
+    "fusion_states": {
+      "NORMAL": 19,
+      "SINGLE_SOURCE": 17,
+      "UNAVAILABLE": 15
+    },
+    "radar": {
+      "valid_count": 36,
+      "coverage": 0.7058823529411765,
+      "mae_m": 0.1843882469377787,
+      "rmse_m": 0.24786413929798973
+    },
+    "camera": {
+      "valid_count": 19,
+      "coverage": 0.37254901960784315,
+      "mae_m": 0.6287952074052537,
+      "rmse_m": 0.7568746218192419
+    },
+    "fused": {
+      "valid_count": 19,
+      "coverage": 0.37254901960784315,
+      "mae_m": 0.19980858021211204,
+      "rmse_m": 0.2529305346417527
+    },
+    "matched_subset": {
+      "radar_distance_m": {
+        "valid_count": 19,
+        "coverage": 1.0,
+        "mae_m": 0.14460411391594358,
+        "rmse_m": 0.19888213373090685
+      },
+      "camera_distance_m": {
+        "valid_count": 19,
+        "coverage": 1.0,
+        "mae_m": 0.6287952074052537,
+        "rmse_m": 0.7568746218192419
+      },
+      "fused_distance_m": {
+        "valid_count": 19,
+        "coverage": 1.0,
+        "mae_m": 0.19980858021211204,
+        "rmse_m": 0.2529305346417527
+      }
+    }
+  },
+  {
+    "scenario": "Both unavailable",
+    "seed": 42,
+    "samples": 41,
+    "fusion_states": {
+      "UNAVAILABLE": 41
+    },
+    "radar": {
+      "valid_count": 0,
+      "coverage": 0.0,
+      "mae_m": null,
+      "rmse_m": null
+    },
+    "camera": {
+      "valid_count": 0,
+      "coverage": 0.0,
+      "mae_m": null,
+      "rmse_m": null
+    },
+    "fused": {
+      "valid_count": 0,
+      "coverage": 0.0,
+      "mae_m": null,
+      "rmse_m": null
+    },
+    "matched_subset": null
+  }
+]
