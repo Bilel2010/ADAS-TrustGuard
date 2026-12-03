@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "backend": "python-can VirtualBus",
+  "versions": {
+    "python": "3.11.18",
+    "python-can": "4.6.1",
+    "cantools": "41.4.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6"
+  },
+  "model_sha256": "653c851d2f6273b339d820d171ddaa43b69827e311d574b6bbcc7fda4f6ce200",
+  "scenarios": {
+    "09_low_visibility": {
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 30,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 26,
+          "WARNING": 4,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    }
+  },
+  "input_sha256": {
+    "scenarios/j07/09_low_visibility.json": "6bbb07b41d36463f22a784dc79c323577cc56b5e6b5f9a9b291b48cdefc357f6",
+    "scenarios/j05/01_stationary_target.json": "9aaab83e8bc801d61ab9e8870350014157725f392860e7de7058563324da61c3",
+    "configs/can/trustguard.dbc": "be9955c934355269263e2098b2e42c15952b28641d499f41fd13d4b02f15e9b4",
+    "src/trustguard/__init__.py": "45b6aa328753602e2c8bbf71148eb61a3814d16a71a106e1800a0eb6c6925107",
+    "src/trustguard/__main__.py": "0611628c83b3f5901d9c080c772a9918601e02ee66b963dc0363fbb3f71304dc",
+    "src/trustguard/adas/__init__.py": "6aebe3560d37a63e18903cf05fc28a8393f040f74949847141863b20f76051db",
+    "src/trustguard/adas/controller.py": "3f0517625421865eb15921880cb07bdd2c2cdddc7ab2a7dd20498f70efc870d4",
+    "src/trustguard/adas/scenarios.py": "f9e9877ba35449dc2edf2f39b92dfe44935b9e3af3a43b5b4e0ea734692aae7b",
+    "src/trustguard/ai/__init__.py": "6216bdb4881806a044861f9d0d9a5c9b3c09630cabe14ac1f345156da926f4ac",
+    "src/trustguard/ai/detector.py": "7158eccc717ae7664a3de312a3674c971e5474486d43b797ec92396193f73db6",
+    "src/trustguard/ai/evaluation.py": "d985e7340857c34c836eda69d56aefbcf30ca42d37c3b26b3321ffef512d3fa4",
+    "src/trustguard/ai/training.py": "99bac62708b5b95187409e4aac0c6560935b86568c8d300c1e1a6573b3c39805",
+    "src/trustguard/communication/__init__.py": "57a34778c9c5922bb6fc0f31d46b97a7f42049af9247dc5764e6e4e92cafc94b",
+    "src/trustguard/communication/ecus.py": "81cf8acdf613587ac5911e59826937f3d95f05f4bf91e0dcebe194211e7844d5",
+    "src/trustguard/communication/monitor.py": "963160f739d48adcd19a571233b3459b201bf3a39b6318640c127777ea335e34",
+    "src/trustguard/communication/network.py": "9e3a935ccd1a5cc863483a26af02a4178bbbfd3ec01681c52f04a1f225f15353",
+    "src/trustguard/communication/protocol.py": "8cfb0d964d7f6b4a2e2bcfe4d8758f884ac44781d1729da59aa663bed24bf9cc",
+    "src/trustguard/dataset/__init__.py": "c94ba18cf0f0338ba198fb2008a1f44e6ba5c5a2976096e56115d693b76922a6",
+    "src/trustguard/dataset/features.py": "b85100ece8d33833f8527071c90f71bff6ddfb8c36d82b76def42df30c406a93",
+    "src/trustguard/dataset/generation.py": "5a0422e51c079cd1cfe74ff9ddfeeb5deed24419d18cf2175b201ae8fe3eab22",
+    "src/trustguard/dataset/pipeline.py": "3bc8b08e0a8c40aa9f280806832029fdf301bf16c473faab27771787964bf277",
+    "src/trustguard/evaluation/__init__.py": "d0eab210a469c5e851e0679736342a1bf684e98e91146b34452a4584e466a24c",
+    "src/trustguard/fault_injection/__init__.py": "8556adbfee878bd1dbf8f4ef8b35976469c22edda5c196c08e295a53594cf09f",
+    "src/trustguard/fault_injection/injector.py": "94ee57ad37c8c0a0ff9743981e22ce4a748474bfc7607357526d5db605b83261",
+    "src/trustguard/fault_injection/scenarios.py": "0b8f9182a07fcf8bfc05d7fb4e1a3e38edec5fc30c09d513aa6377fc691fed72",
+    "src/trustguard/safety/__init__.py": "e48e07e46c5c8d8f1bbd50e7d2c0bb833f192dc5a74f3a8122dbbe08a8a06516",
+    "src/trustguard/safety/closed_loop.py": "899f71cdb506084017a35e568fae5de71f368876141614055821297b80330e51",
+    "src/trustguard/safety/supervisor.py": "fb2cd69cc51263ac00239304d915522221eabaf1dfb0190199405c3ccbfede0d",
+    "src/trustguard/sensors/__init__.py": "d4eb3093ed9281b52ae57bb82aa1953d300725f41c64ee9254a4ae500040cde9",
+    "src/trustguard/sensors/fusion.py": "12a55c4ae969fcd3a2b4d4f49dea1b89298b5d223abe3520679f6877ca15043a",
+    "src/trustguard/sensors/perception.py": "5a7fa1219fad46fc7caf5301b44ef0bdc744f7b85bf3ac83e0389c1e2b381d55",
+    "src/trustguard/sensors/scenarios.py": "42ea1131141fea3a4528d89cba9b1c6f2e1acbf25463e14fa2483d6d5e0973b9",
+    "src/trustguard/simulation/__init__.py": "15d8029ee4d839eaaf2dc8ad3463db9d851179a513bf415cd59c62e6d7a292b8",
+    "src/trustguard/simulation/dynamics.py": "46003da8c420534294e6e4e1f60774ad1f827577d7124e41b9f8e2508bf51156",
+    "src/trustguard/simulation/scenarios.py": "22fcfc3035ea8ac5067b5469a1916a081c0c5b0479d3afdcc8a43a2ec2bddb26",
+    "src/trustguard/system/__init__.py": "683a0d508f7a2a02f99b43874048da579fbdea2327b67ec36c78dbb9f007f1e5",
+    "src/trustguard/system/export.py": "224171f90affead49d847e98f49f9c3f7abda6f770ab90aff8f7f7fddbfe5d95",
+    "src/trustguard/system/service.py": "00a3975f4fcdbfa814c525e586e564110724d5aa5de8fd507cfdeed969da1423"
+  },
+  "totals": {
+    "B": {
+      "simulations": 1,
+      "collisions": 0,
+      "ai_alert_cycles": 0
+    },
+    "C": {
+      "simulations": 1,
+      "collisions": 0,
+      "ai_alert_cycles": 27
+    }
+  }
+}
