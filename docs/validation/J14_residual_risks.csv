@@ -1,0 +1,9 @@
+id,links,finding,evidence_or_limit,next_action,status
+RR-01,HE-01;HE-03;SG-01;FM-05,Supervision can delay necessary braking,J12 introduced collisions including reference trajectories,Inspect source eligibility and timing; revise on separate development cases; independent revalidation,OPEN
+RR-02,HE-02;SG-02;FM-04,Rear collision risk not measured,Only non-closing braking proxy; no follower model,Add follower and broader false braking tests,OPEN
+RR-03,HE-04;SG-03;FSR-05,Total perception loss may leave AEB unavailable,J07/J10 combined scenario and no human response model,Study context-dependent fallback and driver notification,OPEN
+RR-04,FM-01;FM-02;FM-06;CG-01,Sensor agreement and plausibility do not prove truth,Common cause and plausible wrong data not ruled out,Independent sensing evidence and common-cause campaign,OPEN
+RR-05,TH-01;TH-02;TH-03;TH-04;CG-01;CG-02,No cryptographic sender authentication,VirtualBus and local command gate only,Separate authenticated transport and threat assessment,OPEN
+RR-06,SO-01;SO-02;SO-03;SOT-01,Synthetic perception and limited generalization,No calibrated real sensor or unseen-category proof,Independent real-domain data and broader ODD assessment,OPEN
+RR-07,SYS-02;SG-03,High alert burden and advisory AI,Same physical B/C behavior; metrics are exposure proxies,Measure nuisance alerts and human factors without tuning on J12,OPEN
+RR-08,FSR-02;FM-05;SG-03,No physical timing or hardware independence,100 ms simulated cycle and shared process,Timing analysis and hardware independence in future work,OPEN

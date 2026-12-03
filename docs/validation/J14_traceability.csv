@@ -1,0 +1,14 @@
+requirement,goals,module,criterion,test,evidence,test_status,safety_status
+FSR-01,SG-01;CG-01,TrustGuard,Écart > 5 m sur 2 cycles valides ; alerte au plus tard au 2e cycle,TC-01,test_tc01_persistent_disagreement,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-02,SG-01;SG-03;CG-01,CAN monitor,"Âge > 0,3 s ; signaler au cycle suivant (0,1 s nominal)",TC-02,test_tc02_age;test_tc02_stale,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-03,SG-01;SG-02,TrustGuard,Aucune moyenne pondérée des mesures déclarées incompatibles,TC-03,test_disagreement_abstention;test_tc01_persistent_disagreement,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-04,SG-01;SG-03,TrustGuard,DEGRADED ou CRITICAL ; utiliser une source restante seulement si contrôles indépendants satisfaits,TC-04,test_tc04_single_source;test_camera_fallback,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-05,SG-03,TrustGuard,CRITICAL et alerte au cycle suivant ; ne pas inventer de distance ; pas de freinage fort sur données absentes seules,TC-05,test_tc05_both_missing,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-06,SG-02;CG-02,Brake ECU,0–100 % ; aucun freinage fort demandé par le seul score IA ; rejeter entrée non autorisée dans le chemin logiciel,TC-06,test_tc06_local_gate;test_gate_rejects;test_ai_only_advisory;test_ai_does_not_veto_brake,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-07,SG-02;SG-03,TrustGuard,"Au moins 5 cycles cohérents et frais avant retour nominal, et aucun danger actif",TC-07,test_tc07_recovery;test_no_recovery_during_danger,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+FSR-08,SG-01;SG-02,AEB nominal,TTC correct à vitesse de rapprochement positive ; infini sinon ; cas distance nulle traité comme contact,TC-08,test_tc08_ttc,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+CSR-01,CG-01,CAN monitor,Signaler compteur répété hors règle de rollover ou message périmé ; ne pas conclure à une attaque certaine,TC-09,test_tc09_anomaly;test_tc09_sequence_event,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+SFR-01,SOT-01,Sensors / TrustGuard,Qualité déclarée insuffisante entraîne état non nominal ; aucune utilisation de météo cachée,TC-10,test_low_quality;test_feature_allowlist,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+SYS-01,SG-01;SG-02;SG-03,Evaluation,"Comparer collisions, distance min, freinage injustifié et délais pour A/B/C avec mêmes conditions",TC-11,test_j12_comparison,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+SYS-02,SG-01;SG-02;CG-01;SOT-01,AI / Evaluation,"Trajets disjoints train/val/test ; aucune vérité terrain en entrée ; mesurer F1, FPR et latence",TC-12,test_export_disjoint;test_causality;test_extra_forbidden;test_metrics,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
+SYS-03,SG-03;CG-02,TrustGuard,"Chaque cycle de décision enregistre temps simulé, état, motif et commande autorisée",TC-13,test_integrated_scenario,TEST_EVIDENCE_PASSED,NOT_FULLY_DEMONSTRATED
