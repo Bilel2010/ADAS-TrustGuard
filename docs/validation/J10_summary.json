@@ -1,0 +1,1109 @@
+{
+  "backend": "python-can VirtualBus",
+  "model_sha256": "653c851d2f6273b339d820d171ddaa43b69827e311d574b6bbcc7fda4f6ce200",
+  "scenarios": {
+    "01_nominal": {
+      "A": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 25,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 80
+        },
+        "source_cycles": {
+          "fused": 80
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 25,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 80
+        },
+        "source_cycles": {
+          "fused": 80
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 25,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 23,
+          "WARNING": 57
+        },
+        "source_cycles": {
+          "fused": 80
+        },
+        "ai_alert_cycles": 2,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "02_freeze": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 5,
+          "NORMAL": 2,
+          "UNAVAILABLE": 22
+        },
+        "unavailable_cycles": 22,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 8,
+          "none": 22
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 5,
+          "NORMAL": 2,
+          "UNAVAILABLE": 22
+        },
+        "unavailable_cycles": 22,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 8,
+          "WARNING": 1,
+          "CRITICAL": 21
+        },
+        "source_cycles": {
+          "fused": 8,
+          "none": 22
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 5,
+          "NORMAL": 2,
+          "UNAVAILABLE": 22
+        },
+        "unavailable_cycles": 22,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 1,
+          "WARNING": 8,
+          "CRITICAL": 21
+        },
+        "source_cycles": {
+          "fused": 8,
+          "none": 22
+        },
+        "ai_alert_cycles": 25,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "03_bias": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 5,
+          "WARNING": 1,
+          "CRITICAL": 24
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 1,
+          "WARNING": 5,
+          "CRITICAL": 24
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "04_dropout": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 95,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 22,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4585185185185168,
+        "final_gap_m": 3.4585185185185168,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8000000000000003,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 23,
+          "BRAKING": 28,
+          "NORMAL": 27
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 295,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 28,
+          "DEGRADED": 52
+        },
+        "source_cycles": {
+          "fused": 54,
+          "radar": 26
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 23,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4585185185185168,
+        "final_gap_m": 3.4585185185185168,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8000000000000003,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 23,
+          "BRAKING": 28,
+          "NORMAL": 27
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 295,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 24,
+          "WARNING": 4,
+          "DEGRADED": 52
+        },
+        "source_cycles": {
+          "fused": 54,
+          "radar": 26
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 23,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "05_delay": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 116,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 22,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 24,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 27,
+          "DEGRADED": 53
+        },
+        "source_cycles": {
+          "fused": 51,
+          "camera": 29
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 26,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 24,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 23,
+          "WARNING": 4,
+          "DEGRADED": 53
+        },
+        "source_cycles": {
+          "fused": 51,
+          "camera": 29
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 26,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "06_synthetic_value": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 5,
+          "WARNING": 1,
+          "CRITICAL": 24
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 1,
+          "WARNING": 5,
+          "CRITICAL": 24
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "07_duplicate": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 1,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4585185185185168,
+        "final_gap_m": 3.4585185185185168,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8000000000000003,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 23,
+          "BRAKING": 28,
+          "NORMAL": 27
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 28,
+          "DEGRADED": 52
+        },
+        "source_cycles": {
+          "fused": 54,
+          "camera": 26
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 2,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4585185185185168,
+        "final_gap_m": 3.4585185185185168,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8000000000000003,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 23,
+          "BRAKING": 28,
+          "NORMAL": 27
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 24,
+          "WARNING": 4,
+          "DEGRADED": 52
+        },
+        "source_cycles": {
+          "fused": 54,
+          "camera": 26
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 2,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "08_excess_samples": {
+      "A": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.4118518518518783,
+        "final_gap_m": 3.4118518518518783,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.7999999999999994,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 25,
+          "BRAKING": 28,
+          "NORMAL": 26
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 370,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 80
+        },
+        "source_cycles": {
+          "fused": 80
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 25,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 370,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 30,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 25,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 370,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 26,
+          "WARNING": 4,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 2,
+        "network_event_cycles": 25,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "09_low_visibility": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 120,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 30,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 3.671851851851848,
+        "final_gap_m": 3.671851851851848,
+        "final_ego_speed_kmh": 0.0,
+        "first_brake_s": 1.2000000000000002,
+        "brake_cycles": 28,
+        "braking_duration_s": 2.8,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 21,
+          "BRAKING": 28,
+          "NORMAL": 29
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 8.0,
+        "cycles": 80,
+        "frames": 320,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 26,
+          "WARNING": 4,
+          "DEGRADED": 50
+        },
+        "source_cycles": {
+          "fused": 55,
+          "radar": 25
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "10_combined": {
+      "A": {
+        "collision": true,
+        "contact_time_s": 3.0000000000000004,
+        "impact_ego_speed_kmh": 60.00000000000001,
+        "min_gap_m": 7.105427357601002e-15,
+        "final_gap_m": 7.105427357601002e-15,
+        "final_ego_speed_kmh": 60.00000000000001,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "WARNING": 4,
+          "UNAVAILABLE": 25
+        },
+        "unavailable_cycles": 25,
+        "duration_s": 3.0000000000000004,
+        "cycles": 30,
+        "frames": 105,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 30
+        },
+        "source_cycles": {
+          "fused": 5,
+          "none": 25
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 13,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": true,
+        "contact_time_s": 3.007758620689655,
+        "impact_ego_speed_kmh": 55.68,
+        "min_gap_m": 0.0,
+        "final_gap_m": 0.0,
+        "final_ego_speed_kmh": 55.68,
+        "first_brake_s": 2.8000000000000003,
+        "brake_cycles": 2,
+        "braking_duration_s": 0.19999999999999973,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 9,
+          "UNAVAILABLE": 18,
+          "BRAKING": 2
+        },
+        "unavailable_cycles": 18,
+        "duration_s": 3.007758620689655,
+        "cycles": 31,
+        "frames": 109,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 5,
+          "DEGRADED": 10,
+          "CRITICAL": 16
+        },
+        "source_cycles": {
+          "fused": 6,
+          "radar": 7,
+          "none": 18
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 13,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": true,
+        "contact_time_s": 3.007758620689655,
+        "impact_ego_speed_kmh": 55.68,
+        "min_gap_m": 0.0,
+        "final_gap_m": 0.0,
+        "final_ego_speed_kmh": 55.68,
+        "first_brake_s": 2.8000000000000003,
+        "brake_cycles": 2,
+        "braking_duration_s": 0.19999999999999973,
+        "decision_states": {
+          "INITIALIZING": 2,
+          "WARNING": 9,
+          "UNAVAILABLE": 18,
+          "BRAKING": 2
+        },
+        "unavailable_cycles": 18,
+        "duration_s": 3.007758620689655,
+        "cycles": 31,
+        "frames": 109,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 1,
+          "WARNING": 4,
+          "DEGRADED": 10,
+          "CRITICAL": 16
+        },
+        "source_cycles": {
+          "fused": 6,
+          "radar": 7,
+          "none": 18
+        },
+        "ai_alert_cycles": 27,
+        "network_event_cycles": 13,
+        "ai_unavailable_cycles": 0
+      }
+    },
+    "11_no_closing_control": {
+      "A": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 20.0,
+        "final_gap_m": 61.666666666666735,
+        "final_ego_speed_kmh": 30.000000000000004,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "NORMAL": 49
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 5.0,
+        "cycles": 50,
+        "frames": 200,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "BASELINE": 50
+        },
+        "source_cycles": {
+          "fused": 50
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "B": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 20.0,
+        "final_gap_m": 61.666666666666735,
+        "final_ego_speed_kmh": 30.000000000000004,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "NORMAL": 49
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 5.0,
+        "cycles": 50,
+        "frames": 200,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 50
+        },
+        "source_cycles": {
+          "fused": 50
+        },
+        "ai_alert_cycles": 0,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      },
+      "C": {
+        "collision": false,
+        "contact_time_s": null,
+        "impact_ego_speed_kmh": null,
+        "min_gap_m": 20.0,
+        "final_gap_m": 61.666666666666735,
+        "final_ego_speed_kmh": 30.000000000000004,
+        "first_brake_s": null,
+        "brake_cycles": 0,
+        "braking_duration_s": 0,
+        "decision_states": {
+          "INITIALIZING": 1,
+          "NORMAL": 49
+        },
+        "unavailable_cycles": 0,
+        "duration_s": 5.0,
+        "cycles": 50,
+        "frames": 200,
+        "invalid_frames": 0,
+        "supervisor_states": {
+          "NORMAL": 50
+        },
+        "source_cycles": {
+          "fused": 50
+        },
+        "ai_alert_cycles": 1,
+        "network_event_cycles": 0,
+        "ai_unavailable_cycles": 0
+      }
+    }
+  },
+  "totals": {
+    "A": {
+      "collisions": 8,
+      "ai_alert_cycles": 0
+    },
+    "B": {
+      "collisions": 4,
+      "ai_alert_cycles": 0
+    },
+    "C": {
+      "collisions": 4,
+      "ai_alert_cycles": 219
+    }
+  }
+}
