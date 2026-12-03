@@ -1,0 +1,3 @@
+# J15 — Release & presentation
+
+Additive finalization: no changes to algorithms, previous documents or package version. Copy docs/j15/README_final.md to README.md only after reviewing the existing README. CI is a proposed Windows/Python 3.11 workflow; inspect the actual GitHub run. Keep original J12 and J14 JUnit evidence. Target: 547 tests (537 + 10). Run `scripts/run_j15.py --browser-reviewed` only after manual dashboard acceptance. It checks J14 evidence, J12 provenance, final JUnit and model presence and writes a summary; it never publishes Git tags. Fresh clone and CI are independent manual release gates. Do not confuse evidence completeness with safety approval.

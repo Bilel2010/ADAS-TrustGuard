@@ -1,93 +1,65 @@
-# ADAS TrustGuard — Jalon 01 : Project Setup
+# ADAS TrustGuard
 
-Prototype académique de supervision Safety / Security / SOTIF d'un freinage AEB simulé.
-Ce ZIP contient **uniquement le socle du jalon 01**, tâches 1.1 à 1.9. Aucun simulateur AEB, modèle IA ou mécanisme de sûreté n'est encore implémenté. Aucun véhicule réel ne doit être connecté.
+**Academic automotive Safety & Security simulation | Python 3.11 | Virtual CAN | Isolation Forest | Streamlit**
 
-## 1. Démarrage sous Windows
+An experimental supervisor for automatic emergency braking (AEB) with deterministic protection and advisory anomaly detection. Software-only, isolated VirtualBus. Not certified, not suitable for real vehicles.
 
-Prérequis : Windows 10/11, Conda (Miniconda ou Anaconda), Git, VS Code et Internet pour télécharger les dépendances. Utiliser un terminal PowerShell où `conda --version` fonctionne (par exemple Anaconda PowerShell Prompt).
+[![Regression](https://github.com/Bilel2010/ADAS-TrustGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/Bilel2010/ADAS-TrustGuard/actions/workflows/ci.yml)
 
-Extraire le ZIP dans un dossier accessible en écriture, par exemple `D:\Projet_ADAS`. Il crée un sous-dossier `ADAS-TrustGuard`. Dans PowerShell :
+## Architecture
+
+```mermaid
+flowchart LR
+  V[Vehicle dynamics] --> S[Virtual radar / camera]
+  S --> F[Synthetic anomalies]
+  F --> CAN[Virtual CAN / DBC]
+  CAN --> A[AEB and perception fusion]
+  CAN --> M[Deterministic supervision]
+  CAN --> I[39 features / Isolation Forest]
+  I --> W[Advisory alerts]
+  A --> M
+  M --> B[Brake ECU]
+  B --> V
+  M --> UI[Telemetry / Streamlit]
+  W --> UI
+```
+
+Modes: A = baseline AEB; B = deterministic TrustGuard; C = B + advisory Isolation Forest. AI does not authorize braking. Ground truth and labels are restricted to evaluation. All identifiers and observations are synthetic.
+
+## Install (Windows / PowerShell)
+
+Clone your authorized repository and use Python 3.11 via Conda.
 
 ```powershell
-Set-Location 'D:\Projet_ADAS\ADAS-TrustGuard'
-conda --version
-git --version
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Set-ExecutionPolicy -Scope Process Bypass
 .\scripts\setup.ps1
 ```
 
-La politique d'exécution ne change que pour la session PowerShell courante. Le script affiche la progression et s'arrête à la première commande en échec. Il crée (ou réutilise après vérification Python 3.11) l'environnement `adas-trustguard-py311`, installe les dépendances, installe le paquet local en mode éditable, initialise Git si nécessaire et lance la vérification puis les tests.
-Il ne supprime pas un environnement existant, ne publie rien en ligne et ne modifie pas d'autres projets. Si un environnement du même nom contient un autre Python, il s'arrête.
-
-## 2. Vérifier et tester à nouveau
-
-Depuis la racine du projet :
+The setup installs the dependencies and runs checks. For a fresh clone, generated datasets, reports and model are intentionally absent. Reproduce them using the scripts below. Preserve existing evidence; use a new clone or new run name rather than overwriting.
 
 ```powershell
-.\scripts\test.ps1
+conda run --no-capture-output -n adas-trustguard-py311 python -u scripts/run_j08.py
+conda run --no-capture-output -n adas-trustguard-py311 python -u scripts/verify_j08.py
+conda run --no-capture-output -n adas-trustguard-py311 python -u scripts/run_j09.py
+conda run --no-capture-output -n adas-trustguard-py311 python -m streamlit run dashboard/app.py --server.address 127.0.0.1
 ```
 
-Ou exécuter séparément :
+Open http://127.0.0.1:8501. Select a scenario and modes A/B/C. Replay calculated trajectories, inspect perception/CAN, score and supervisor state, and export. Never load an untrusted joblib artifact. See `docs/j14/user_manual.md`.
+
+## Validation
 
 ```powershell
-conda run --no-capture-output -n adas-trustguard-py311 python -u scripts/check_environment.py
-conda run --no-capture-output -n adas-trustguard-py311 python -m pip check
-conda run --no-capture-output -n adas-trustguard-py311 python -u -m trustguard
 conda run --no-capture-output -n adas-trustguard-py311 python -u -m pytest -v -s
 ```
 
-Résultats attendus : Python 3.11.x, toutes les bibliothèques importées, échange CAN virtuel et entraînement miniature IA réussis, aucun conflit pip, puis **19 tests réussis**. Le nombre correspond à la suite fournie et non à des tests du futur AEB. Voir `docs/jalon_01.md` pour les neuf tâches et leurs preuves.
+J12 Windows benchmark: 141 runs across 47 cases; collisions A/B/C = 11/9/9. Five avoided, three introduced; on fresh cases 3/5/5. These results do not establish general safety or superiority of AI. The J15 target is 547 passing tests; confirm using actual CI and local logs. The J14 safety case records 13 requirements and eight open risks. See `docs/j14/` and `docs/validation/`. The package metadata stays at 0.1.0 to preserve J01 regression contracts; v1.0.0 is a Git academic release tag, not a PyPI version.
 
-## 3. VS Code
+## Repository
 
-Ouvrir ce dossier (pas son parent) dans VS Code : `code .` ou File > Open Folder.
-Installer les extensions recommandées Python et Pylance. `Ctrl+Shift+P` > Python: Select Interpreter > sélectionner `adas-trustguard-py311` (Python 3.11). Si absent, afficher le chemin avec :
+- `src/trustguard/`: reusable simulation, CAN, AI, safety, service and evaluation modules
+- `configs/`, `scenarios/`: reproducible experiments
+- `dashboard/`: Streamlit control center
+- `scripts/`, `tests/`: execution and regression
+- `docs/`: engineering analyses, evidence and guides
 
-```powershell
-conda run --no-capture-output -n adas-trustguard-py311 python -c "import sys; print(sys.executable)"
-```
-
-Sélectionner ce chemin via Enter interpreter path. Lancer les tests via l'onglet Testing ou utiliser le terminal. Le terminal peut ne pas activer Conda automatiquement : les commandes `conda run` fonctionnent sans activation.
-
-## 4. Git et GitHub (action de l'utilisateur)
-
-Le script initialise Git localement, mais ne crée ni commit ni dépôt distant. Après validation, contrôler les fichiers :
-
-```powershell
-git status
-git add .
-git diff --cached --stat
-git commit -m "chore: initialize ADAS TrustGuard project (J01)"
-```
-
-Si Git demande votre identité, configurer `git config user.name "Votre nom"` puis `git config user.email "Votre email"` dans ce dépôt. Créer ensuite un dépôt GitHub vide nommé `ADAS-TrustGuard` (privé si souhaité), sans README initial. Remplacer `VOTRE_COMPTE` par votre identifiant réel :
-
-```powershell
-git branch -M main
-git remote add origin https://github.com/VOTRE_COMPTE/ADAS-TrustGuard.git
-git push -u origin main
-```
-
-Ne pas relancer `remote add` si `origin` existe déjà : vérifier `git remote -v`. Authentification GitHub à effectuer par vos soins. Aucun token ou secret ne doit être ajouté au dépôt.
-
-## 5. Organisation et reproductibilité
-
-- `src/trustguard/` : paquet Python et futurs modules (dossiers réservés).
-- `scripts/` : installation, vérification et tests.
-- `tests/` : contrôles du socle et tests de l'environnement.
-- `configs/`, `scenarios/`, `data/`, `models/`, `dashboard/`, `reports/` : espaces réservés aux prochains jalons.
-- `docs/` : journal de validation et futurs documents d'ingénierie.
-- `.vscode/` : réglages pytest et recommandations d'extensions.
-- `environment.yml` : environnement Conda Python 3.11 avec dépendances pip.
-- `requirements.txt` : contraintes de versions directes, pas un verrou transitif exact. Après installation réussie, `conda run --no-capture-output -n adas-trustguard-py311 python -m pip freeze` permet de relever les versions réellement installées. Les fichiers de résultats locaux sont ignorés par Git par défaut.
-
-## 6. Dépannage
-
-- `conda` non reconnu : ouvrir Anaconda PowerShell Prompt ou initialiser PowerShell avec `conda init powershell` depuis un terminal où Conda fonctionne, puis rouvrir PowerShell.
-- `git` non reconnu : installer Git for Windows et rouvrir le terminal.
-- `Access denied` : extraire dans un dossier où vous avez les droits d'écriture, par exemple dans Documents.
-- Erreur réseau ou pip : conserver la sortie complète ; ne pas modifier les versions au hasard.
-- Le script peut être relancé après correction ; il ne recrée pas un environnement déjà existant et réutilise le dépôt local.
-
-Statut : **J01 à valider sur le poste Windows**, puis J02 (Item Definition, HARA, TARA, exigences).
+No physical bus, public deployment or real-time guarantee. The repository may remain private; invite authorized evaluators if required. No license is granted by this README; choose one only with all contributors' agreement.
