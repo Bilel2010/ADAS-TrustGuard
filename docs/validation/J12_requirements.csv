@@ -1,0 +1,14 @@
+requirement,test,criterion,evidence,status,scope
+FSR-01,TC-01,Écart > 5 m sur 2 cycles valides ; alerte au plus tard au 2e cycle,test_tc01_persistent_disagreement,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-02,TC-02,"Âge > 0,3 s ; signaler au cycle suivant (0,1 s nominal)",test_tc02_age;test_tc02_stale,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-03,TC-03,Aucune moyenne pondérée des mesures déclarées incompatibles,test_disagreement_abstention;test_tc01_persistent_disagreement,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-04,TC-04,DEGRADED ou CRITICAL ; utiliser une source restante seulement si contrôles indépendants satisfaits,test_tc04_single_source;test_camera_fallback,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-05,TC-05,CRITICAL et alerte au cycle suivant ; ne pas inventer de distance ; pas de freinage fort sur données absentes seules,test_tc05_both_missing,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-06,TC-06,0–100 % ; aucun freinage fort demandé par le seul score IA ; rejeter entrée non autorisée dans le chemin logiciel,test_tc06_local_gate;test_gate_rejects;test_ai_only_advisory;test_ai_does_not_veto_brake,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-07,TC-07,"Au moins 5 cycles cohérents et frais avant retour nominal, et aucun danger actif",test_tc07_recovery;test_no_recovery_during_danger,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+FSR-08,TC-08,TTC correct à vitesse de rapprochement positive ; infini sinon ; cas distance nulle traité comme contact,test_tc08_ttc,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+CSR-01,TC-09,Signaler compteur répété hors règle de rollover ou message périmé ; ne pas conclure à une attaque certaine,test_tc09_anomaly;test_tc09_sequence_event,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+SFR-01,TC-10,Qualité déclarée insuffisante entraîne état non nominal ; aucune utilisation de météo cachée,test_low_quality;test_feature_allowlist,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+SYS-01,TC-11,"Comparer collisions, distance min, freinage injustifié et délais pour A/B/C avec mêmes conditions",test_j12_comparison,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+SYS-02,TC-12,"Trajets disjoints train/val/test ; aucune vérité terrain en entrée ; mesurer F1, FPR et latence",test_export_disjoint;test_causality;test_extra_forbidden;test_metrics,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
+SYS-03,TC-13,"Chaque cycle de décision enregistre temps simulé, état, motif et commande autorisée",test_integrated_scenario,TEST_EVIDENCE_PASSED,software tests only; not full requirement satisfaction
