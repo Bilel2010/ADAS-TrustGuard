@@ -1,0 +1,29 @@
+{
+  "status": "ACADEMIC_RELEASE_READY_FOR_REVIEW",
+  "safety_conclusion": "NOT_DEMONSTRATED_FOR_REAL_VEHICLE",
+  "tests": {
+    "total": 547,
+    "passed": 547,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "j13_passed": 28,
+    "j13_total": 28
+  },
+  "simulation_count": 141,
+  "selected_evidence": 13,
+  "open_risks": 8,
+  "collision_counts": {
+    "A": 11,
+    "B": 9,
+    "C": 9
+  },
+  "browser_acceptance": "USER_DECLARED_REVIEWED",
+  "hashes": {
+    "j15_junit": "d5e0932465af3e8be6d4c178b4ae81e1718787440fae36b2006a35d47731a549",
+    "j14_checksums": "b5b35f7129e240285c4559be0e25b937a2d8aa1eaa1e1479b7bc9ee48fdbb9af",
+    "j12_checksums": "dfc65389594e8283a13c237c37425129d4d7ba6ac8b96f01b3ffaffb2f87ac58",
+    "model": "653c851d2f6273b339d820d171ddaa43b69827e311d574b6bbcc7fda4f6ce200",
+    "model_card": "9941780c77f99c5ef6d175b3a69ed9f45a633610bd723feacee8ff3e35b1a23f"
+  }
+}
